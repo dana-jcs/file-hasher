@@ -30,3 +30,7 @@ The other four files kept the same hashes.
 ## Verification
 My results match the Windows tool:
 certutil -hashfile test_folder\b.txt SHA256
+
+## Setup
+Unzip test_folder.zip first, so that the test_folder/ folder is
+next to hash_files.py. Then run: python hash_files.py
